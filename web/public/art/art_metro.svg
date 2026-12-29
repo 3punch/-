@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="واگن مترو، صبح زود">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131a24"/><stop offset="1" stop-color="#1c2633"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c121b"/><stop offset="0.5" stop-color="#1b2a3c"/><stop offset="1" stop-color="#0c121b"/></linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="60" width="1600" height="26" fill="#d7dde6" opacity="0.35"/>
+  <rect x="120" y="120" width="1360" height="320" fill="#0e141d" stroke="#2a3444" stroke-width="8"/>
+  <g fill="url(#win)" stroke="#2a3444" stroke-width="6">
+    <rect x="160" y="150" width="360" height="260"/><rect x="560" y="150" width="380" height="260"/><rect x="980" y="150" width="460" height="260"/>
+  </g>
+  <g stroke="#5f7f9f" stroke-width="3" opacity="0.35">
+    <line x1="200" y1="220" x2="480" y2="220"/><line x1="640" y1="260" x2="900" y2="260"/><line x1="1040" y1="230" x2="1400" y2="230"/>
+  </g>
+  <g fill="#8a8f9c">
+    <rect x="300" y="60" width="8" height="260"/><rect x="760" y="60" width="8" height="260"/><rect x="1200" y="60" width="8" height="260"/>
+  </g>
+  <g fill="none" stroke="#8a8f9c" stroke-width="7">
+    <circle cx="304" cy="352" r="26"/><circle cx="764" cy="352" r="26"/><circle cx="1204" cy="352" r="26"/>
+  </g>
+  <rect x="0" y="560" width="1600" height="110" fill="#1f3242"/>
+  <rect x="0" y="560" width="1600" height="14" fill="#2f4a60"/>
+  <rect x="0" y="720" width="1600" height="180" fill="#151b24"/>
+  <rect x="0" y="720" width="1600" height="10" fill="#26303d"/>
+  <g>
+    <rect x="190" y="420" width="90" height="46" rx="20" fill="#1a222e"/>
+    <circle cx="235" cy="360" r="28" fill="#1a222e"/>
+    <path d="M182 560 Q 200 470 235 462 Q 275 470 292 560 Z" fill="#d6a63c"/>
+    <rect x="210" y="470" width="12" height="60" fill="#b8892a"/>
+  </g>
+  <g>
+    <circle cx="560" cy="352" r="30" fill="#1a222e"/>
+    <path d="M512 560 Q 520 420 560 400 Q 600 420 612 560 Z" fill="#232c38"/>
+    <path d="M526 410 Q 510 350 500 330" stroke="#8a8f9c" stroke-width="4" fill="none"/>
+    <path d="M594 410 Q 610 350 620 330" stroke="#8a8f9c" stroke-width="4" fill="none"/>
+    <path d="M478 400 Q 540 352 640 396 Q 560 428 478 400 Z" fill="#2c3745"/>
+  </g>
+  <ellipse cx="235" cy="620" rx="160" ry="26" fill="#f2a65a" opacity="0.06"/>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

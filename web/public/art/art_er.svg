@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="اورژانس بیمارستان، شب">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13202a"/><stop offset="1" stop-color="#0c131b"/></linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22414c"/><stop offset="1" stop-color="#162c36"/></linearGradient>
+    <radialGradient id="mon" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8fd0c0" stop-opacity="0.8"/><stop offset="1" stop-color="#8fd0c0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="#d7e4ea" opacity="0.55">
+    <rect x="180" y="50" width="300" height="22" rx="8"/><rect x="620" y="80" width="360" height="22" rx="8"/><rect x="1120" y="50" width="300" height="22" rx="8"/>
+  </g>
+  <g fill="#f6d9a8" opacity="0.07">
+    <polygon points="180,72 480,72 560,340 120,340"/><polygon points="620,102 980,102 1060,360 560,360"/><polygon points="1120,72 1420,72 1500,340 1060,340"/>
+  </g>
+  <rect x="0" y="600" width="1600" height="300" fill="#0e1720"/>
+  <g>
+    <path d="M80 300 Q 300 260 520 300 L 520 640 L 80 640 Z" fill="url(#curtain)"/>
+    <path d="M120 300 Q 140 470 110 640 M220 290 Q 250 470 210 640 M330 280 Q 360 470 320 640 M440 290 Q 470 470 430 640" stroke="#0f2028" stroke-width="8" fill="none" opacity="0.7"/>
+    <rect x="140" y="560" width="330" height="40" rx="12" fill="#cfd8dc" opacity="0.85"/><rect x="140" y="540" width="90" height="24" rx="12" fill="#e8eef0" opacity="0.9"/>
+  </g>
+  <g>
+    <path d="M580 280 Q 800 240 1020 280 L 1020 640 L 580 640 Z" fill="url(#curtain)" opacity="0.9"/>
+    <path d="M640 280 Q 660 470 630 640 M760 270 Q 790 470 750 640 M880 270 Q 910 470 870 640 M980 280 Q 1000 470 970 640" stroke="#0f2028" stroke-width="8" fill="none" opacity="0.7"/>
+    <rect x="650" y="560" width="330" height="40" rx="12" fill="#cfd8dc" opacity="0.85"/><rect x="650" y="540" width="90" height="24" rx="12" fill="#e8eef0" opacity="0.9"/>
+  </g>
+  <g>
+    <path d="M1080 300 Q 1300 260 1520 300 L 1520 640 L 1080 640 Z" fill="url(#curtain)"/>
+    <path d="M1140 300 Q 1160 470 1130 640 M1250 290 Q 1280 470 1240 640 M1360 290 Q 1390 470 1350 640 M1460 300 Q 1480 470 1450 640" stroke="#0f2028" stroke-width="8" fill="none" opacity="0.7"/>
+    <rect x="1130" y="560" width="330" height="40" rx="12" fill="#cfd8dc" opacity="0.85"/><rect x="1130" y="540" width="90" height="24" rx="12" fill="#e8eef0" opacity="0.9"/>
+  </g>
+  <g>
+    <rect x="250" y="380" width="110" height="80" rx="8" fill="#0a1218" stroke="#2a3a44" stroke-width="5"/>
+    <polyline points="262,430 286,430 296,404 310,446 322,420 348,420" fill="none" stroke="#8fd0c0" stroke-width="4"/>
+    <circle cx="305" cy="420" r="80" fill="url(#mon)"/>
+  </g>
+  <g>
+    <rect x="720" y="370" width="110" height="80" rx="8" fill="#0a1218" stroke="#2a3a44" stroke-width="5"/>
+    <polyline points="732,420 756,420 766,396 780,438 792,412 818,412" fill="none" stroke="#f2a65a" stroke-width="4"/>
+    <circle cx="775" cy="410" r="80" fill="url(#mon)" opacity="0.6"/>
+  </g>
+  <g stroke="#8a9aa6" stroke-width="6" fill="none">
+    <line x1="540" y1="330" x2="540" y2="640"/><path d="M512 360 Q 540 330 568 360"/><rect x="516" y="360" width="48" height="90" rx="6" fill="#cfe0e6" opacity="0.35"/>
+    <line x1="1040" y1="330" x2="1040" y2="640"/><path d="M1012 360 Q 1040 330 1068 360"/><rect x="1016" y="360" width="48" height="90" rx="6" fill="#cfe0e6" opacity="0.35"/>
+  </g>
+  <rect x="560" y="640" width="480" height="50" rx="12" fill="#1a2a34"/>
+  <rect x="600" y="690" width="400" height="160" fill="#14212a"/>
+  <rect x="1140" y="680" width="300" height="150" rx="10" fill="#17242e"/>
+  <rect x="1220" y="640" width="140" height="50" rx="8" fill="#203440"/>
+  <rect x="1260" y="600" width="60" height="44" rx="8" fill="#0a1218"/>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

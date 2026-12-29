@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="راهروی بیمارستان">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16202a"/><stop offset="1" stop-color="#0f151d"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25333f"/><stop offset="1" stop-color="#131a22"/></linearGradient>
+    <radialGradient id="end" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f6d9a8" stop-opacity="0.85"/><stop offset="0.5" stop-color="#f2a65a" stop-opacity="0.25"/><stop offset="1" stop-color="#f2a65a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <polygon points="0,0 1600,0 980,300 620,300" fill="#1b2630"/>
+  <polygon points="0,900 1600,900 980,640 620,640" fill="url(#floor)"/>
+  <rect x="620" y="300" width="360" height="340" fill="#232f3b"/>
+  <rect x="760" y="380" width="80" height="180" fill="#31404f"/>
+  <circle cx="800" cy="420" r="200" fill="url(#end)"/>
+  <g fill="#9fb0c0" opacity="0.85">
+    <polygon points="700,120 900,120 860,156 740,156"/><polygon points="760,190 840,190 822,214 778,214"/>
+  </g>
+  <g fill="none" stroke="#3a4a59" stroke-width="6">
+    <polygon points="0,160 620,330 620,380 0,280"/><polygon points="1600,160 980,330 980,380 1600,280"/>
+    <rect x="160" y="350" width="110" height="270" fill="#1b2530"/><rect x="1330" y="350" width="110" height="270" fill="#1b2530"/>
+    <rect x="340" y="420" width="80" height="200" fill="#18212b"/><rect x="1180" y="420" width="80" height="200" fill="#18212b"/>
+  </g>
+  <polygon points="120,560 430,560 300,470 250,470" fill="#2a3440"/>
+  <rect x="120" y="560" width="310" height="20" fill="#1a222c"/>
+  <line x1="150" y1="580" x2="150" y2="680" stroke="#111820" stroke-width="10"/><line x1="400" y1="580" x2="400" y2="680" stroke="#111820" stroke-width="10"/>
+  <polygon points="110,720 430,720 480,820 60,820" fill="#f6d9a8" opacity="0.1"/>
+  <polygon points="1390,280 1480,280 1600,380 1600,430 1390,330" fill="#f6d9a8" opacity="0.09"/>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

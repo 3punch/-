@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="چهارراه سپیدار، شب">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0e15"/><stop offset="1" stop-color="#141b26"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a222f"/><stop offset="1" stop-color="#0e131b"/></linearGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e07a5f" stop-opacity="0.7"/><stop offset="1" stop-color="#e07a5f" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f2a65a" stop-opacity="0.7"/><stop offset="1" stop-color="#f2a65a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="#0f141d">
+    <rect x="0" y="150" width="330" height="420"/><rect x="330" y="230" width="220" height="340"/><rect x="1050" y="200" width="260" height="370"/><rect x="1310" y="130" width="290" height="440"/>
+  </g>
+  <g fill="#f2c78a" opacity="0.45">
+    <rect x="60" y="220" width="22" height="34"/><rect x="150" y="260" width="22" height="34"/><rect x="240" y="210" width="22" height="34"/><rect x="400" y="300" width="20" height="30"/><rect x="1120" y="260" width="22" height="34"/><rect x="1210" y="320" width="22" height="34"/><rect x="1400" y="220" width="24" height="36"/><rect x="1500" y="300" width="24" height="36"/>
+  </g>
+  <rect x="0" y="560" width="1600" height="340" fill="url(#road)"/>
+  <polygon points="560,560 1040,560 1600,900 0,900" fill="#161d29"/>
+  <polygon points="760,560 840,560 900,900 700,900" fill="#0f141d"/>
+  <g stroke="#c9ccd4" stroke-width="6" opacity="0.5">
+    <line x1="620" y1="600" x2="560" y2="620"/><line x1="580" y1="660" x2="480" y2="700"/><line x1="520" y1="740" x2="360" y2="810"/><line x1="980" y1="600" x2="1040" y2="620"/><line x1="1020" y1="660" x2="1120" y2="700"/><line x1="1080" y1="740" x2="1240" y2="810"/>
+  </g>
+  <g fill="#c9ccd4" opacity="0.28">
+    <polygon points="480,860 560,840 560,860 480,884"/><polygon points="600,844 690,826 690,846 600,868"/><polygon points="730,826 830,812 830,830 730,850"/><polygon points="870,812 970,804 970,822 870,832"/><polygon points="1010,804 1110,800 1110,818 1010,824"/><polygon points="1150,800 1240,800 1240,818 1150,820"/>
+  </g>
+  <rect x="1060" y="360" width="10" height="200" fill="#0b0f16"/>
+  <rect x="1026" y="330" width="80" height="150" rx="16" fill="#0a0d13" stroke="#2a3140" stroke-width="4"/>
+  <circle cx="1066" cy="370" r="14" fill="#e07a5f"/><circle cx="1066" cy="410" r="14" fill="#3a2a1e"/><circle cx="1066" cy="450" r="14" fill="#3a2a1e"/>
+  <circle cx="1066" cy="372" r="70" fill="url(#glowR)"/>
+  <rect x="470" y="390" width="8" height="170" fill="#0b0f16"/>
+  <rect x="446" y="360" width="56" height="70" rx="12" fill="#0a0d13" stroke="#2a3140" stroke-width="4"/>
+  <circle cx="474" cy="382" r="9" fill="#f2a65a"/><circle cx="474" cy="410" r="9" fill="#2c3a2c"/>
+  <circle cx="474" cy="384" r="52" fill="url(#glowA)"/>
+  <ellipse cx="1066" cy="700" rx="46" ry="120" fill="#e07a5f" opacity="0.12"/>
+  <ellipse cx="474" cy="660" rx="36" ry="110" fill="#f2a65a" opacity="0.1"/>
+  <rect x="240" y="300" width="26" height="270" fill="#080b10"/>
+  <ellipse cx="250" cy="250" rx="190" ry="130" fill="#0c1118"/>
+  <ellipse cx="420" cy="290" rx="120" ry="80" fill="#0c1118"/>
+  <g fill="#f2a65a" opacity="0.5">
+    <circle cx="150" cy="640" r="4"/><circle cx="180" cy="700" r="3"/><circle cx="1400" cy="620" r="4"/><circle cx="1440" cy="690" r="3"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

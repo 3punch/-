@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="اتاق مربی، شب">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a23"/><stop offset="1" stop-color="#0c1219"/></linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f2a65a" stop-opacity="0.7"/><stop offset="0.5" stop-color="#f2a65a" stop-opacity="0.2"/><stop offset="1" stop-color="#f2a65a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="scr" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#ffe1b0" stop-opacity="0.55"/><stop offset="1" stop-color="#f2a65a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="field" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c9e6b8" stop-opacity="0.7"/><stop offset="1" stop-color="#c9e6b8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="960" y="100" width="480" height="380" fill="#0b121a" stroke="#34414f" stroke-width="10"/>
+  <rect x="980" y="120" width="440" height="340" fill="#0e1a22"/>
+  <polygon points="980,450 1420,450 1360,300 1040,300" fill="#163026"/>
+  <circle cx="1140" cy="300" r="110" fill="url(#field)"/>
+  <circle cx="1280" cy="260" r="60" fill="url(#field)" opacity="0.7"/>
+  <rect x="1134" y="270" width="8" height="90" fill="#0a1016"/>
+  <rect x="1200" y="250" width="4" height="60" fill="#0a1016"/>
+  <g stroke="#8fa6c4" stroke-width="2" opacity="0.25">
+    <line x1="1010" y1="140" x2="1004" y2="200"/><line x1="1120" y1="130" x2="1114" y2="190"/><line x1="1340" y1="140" x2="1334" y2="200"/><line x1="1400" y1="200" x2="1394" y2="260"/>
+  </g>
+  <g fill="#f2c78a" opacity="0.5">
+    <rect x="250" y="150" width="120" height="86" rx="4"/><rect x="396" y="180" width="100" height="70" rx="4"/><rect x="520" y="140" width="130" height="90" rx="4"/>
+  </g>
+  <g fill="#1a222c">
+    <rect x="250" y="150" width="120" height="86" rx="4"/><rect x="396" y="180" width="100" height="70" rx="4"/><rect x="520" y="140" width="130" height="90" rx="4"/>
+  </g>
+  <g fill="#8a9aa6" opacity="0.6">
+    <circle cx="275" cy="195" r="10"/><circle cx="320" cy="195" r="10"/><circle cx="290" cy="170" r="8"/>
+    <circle cx="425" cy="215" r="9"/><circle cx="470" cy="215" r="9"/>
+    <circle cx="555" cy="185" r="10"/><circle cx="605" cy="185" r="10"/><circle cx="580" cy="160" r="8"/>
+  </g>
+  <circle cx="420" cy="420" r="340" fill="url(#lamp)" opacity="0.5"/>
+  <rect x="140" y="560" width="900" height="34" rx="10" fill="#2a2620"/>
+  <rect x="180" y="594" width="34" height="210" fill="#1a1713"/><rect x="960" y="594" width="34" height="210" fill="#1a1713"/>
+  <polygon points="360,560 640,560 690,586 310,586" fill="#3a3f4a"/>
+  <rect x="400" y="400" width="250" height="164" rx="8" fill="#161b25" stroke="#4a5163" stroke-width="4"/>
+  <rect x="416" y="416" width="218" height="132" fill="#232c3c"/>
+  <g fill="#c9ccd4" opacity="0.75">
+    <rect x="436" y="436" width="120" height="10"/><rect x="436" y="460" width="170" height="8"/><rect x="436" y="480" width="150" height="8"/><rect x="436" y="500" width="160" height="8"/><rect x="436" y="520" width="110" height="8"/>
+  </g>
+  <rect x="592" y="502" width="14" height="32" fill="#f2a65a"/>
+  <circle cx="520" cy="500" r="200" fill="url(#scr)"/>
+  <g>
+    <rect x="840" y="440" width="90" height="120" rx="10" fill="#c9a24a" opacity="0.85"/>
+    <polygon points="870,440 905,390 935,450 910,460 890,445" fill="#e8c46a"/>
+    <rect x="862" y="500" width="46" height="34" rx="6" fill="#7a5f24"/>
+    <rect x="820" y="556" width="130" height="16" rx="6" fill="#1a1713"/>
+  </g>
+  <g>
+    <rect x="180" y="360" width="12" height="200" fill="#2a2f3a"/>
+    <polygon points="192,372 290,320 290,372 192,392" fill="#f2a65a" opacity="0.85"/>
+    <path d="M290 340 L520 520 L290 560 Z" fill="#f2a65a" opacity="0.08"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

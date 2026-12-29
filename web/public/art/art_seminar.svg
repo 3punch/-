@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="اتاق سمینار، صبح">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a222c"/><stop offset="1" stop-color="#10161e"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d6e3"/><stop offset="1" stop-color="#7d8fa3"/></linearGradient>
+    <radialGradient id="screen" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#ffe1b0" stop-opacity="0.55"/><stop offset="1" stop-color="#f2a65a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="1000" y="110" width="460" height="330" fill="url(#win)" stroke="#2c3744" stroke-width="12"/>
+  <line x1="1230" y1="110" x2="1230" y2="440" stroke="#2c3744" stroke-width="8"/>
+  <g fill="#f6d9a8" opacity="0.18">
+    <polygon points="1000,110 1400,110 1300,760 900,760"/>
+  </g>
+  <g fill="#f6d9a8" opacity="0.1">
+    <polygon points="1010,200 1410,210 1400,240 1000,230"/><polygon points="990,300 1390,310 1380,340 980,330"/><polygon points="975,400 1375,410 1365,440 965,430"/>
+  </g>
+  <rect x="80" y="120" width="420" height="260" rx="6" fill="#e7e2d8" opacity="0.14" stroke="#3a4654" stroke-width="6"/>
+  <g stroke="#8fa6c4" stroke-width="3" opacity="0.3">
+    <line x1="120" y1="180" x2="440" y2="180"/><line x1="120" y1="220" x2="380" y2="220"/><line x1="120" y1="260" x2="420" y2="260"/><line x1="120" y1="300" x2="330" y2="300"/>
+  </g>
+  <rect x="180" y="560" width="1240" height="44" rx="10" fill="#2a2620"/>
+  <rect x="220" y="604" width="30" height="190" fill="#1c1915"/><rect x="1350" y="604" width="30" height="190" fill="#1c1915"/>
+  <polygon points="560,560 820,560 860,584 520,584" fill="#3a3f4a"/>
+  <rect x="590" y="392" width="250" height="168" rx="8" fill="#161b25" stroke="#4a5163" stroke-width="4"/>
+  <rect x="604" y="408" width="222" height="136" fill="#232c3c"/>
+  <rect x="630" y="490" width="24" height="42" fill="#8a8f9c"/><rect x="668" y="470" width="24" height="62" fill="#c9ccd4"/><rect x="706" y="482" width="24" height="50" fill="#8a8f9c"/><rect x="744" y="452" width="24" height="80" fill="#f2a65a"/>
+  <rect x="786" y="452" width="24" height="80" fill="none" stroke="#c5695a" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="700" cy="510" r="190" fill="url(#screen)"/>
+  <g fill="#d9d2c4" opacity="0.22">
+    <rect x="960" y="500" width="26" height="56" rx="5"/><rect x="1120" y="504" width="26" height="52" rx="5"/>
+  </g>
+  <g fill="#10151d">
+    <circle cx="360" cy="470" r="42"/><path d="M270 640 Q 290 510 360 505 Q 430 510 450 640 Z"/>
+    <circle cx="1200" cy="460" r="44"/><path d="M1100 650 Q 1120 500 1200 495 Q 1280 500 1300 650 Z"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>

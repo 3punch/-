@@ -19,23 +19,76 @@ import {
   renderMenu,
   renderPlay,
   setArt,
+  type EndingInfo,
   type PlayRefs,
   type ScenarioCard,
 } from './ui';
 
-type Catalog = { id: ScenarioId; title: string; role: string; playable: boolean }[];
+type CatalogItem = {
+  id: ScenarioId;
+  title: string;
+  role: string;
+  playable: boolean;
+  cover: string;
+  endings: EndingInfo[];
+};
 
-// فقط آیدا در MVP قابل شروع است. بقیه در فاز بعد.
-const CATALOG: Catalog = [
-  { id: 'aida', title: 'نسخهٔ نهایی', role: 'آیدا · دانشجوی ارشد، ۲۴ ساعت تا دفاع', playable: true },
-  { id: 'saman', title: 'شیفت پنج', role: 'سامان · راننده، شب', playable: false },
-  { id: 'narges', title: 'تخت خالی', role: 'نرگس · پرستار اورژانس', playable: false },
-  { id: 'kian', title: 'لیست ۱۸ نفره', role: 'کیان · مربی آکادمی', playable: false },
+const CATALOG: CatalogItem[] = [
+  {
+    id: 'aida',
+    title: 'نسخهٔ نهایی',
+    role: 'آیدا · دانشجوی ارشد، ۲۴ ساعت تا دفاع',
+    playable: true,
+    cover: 'art_dorm.svg',
+    endings: [
+      { id: 'aida_kept', name: 'نمره' },
+      { id: 'aida_spent', name: 'تاریخ جدید' },
+      { id: 'aida_broke', name: 'قبول' },
+      { id: 'aida_redone', name: 'عدد واقعی' },
+    ],
+  },
+  {
+    id: 'saman',
+    title: 'شیفت پنج',
+    role: 'سامان · رانندهٔ تاکسی شب',
+    playable: true,
+    cover: 'art_taxi.svg',
+    endings: [
+      { id: 'saman_returned', name: 'پاکت برگشت' },
+      { id: 'saman_late', name: 'پاکت دیر رسید' },
+      { id: 'saman_kept', name: 'پاکت ماند' },
+      { id: 'saman_both', name: 'هر دو' },
+    ],
+  },
+  {
+    id: 'narges',
+    title: 'تخت خالی',
+    role: 'نرگس · پرستار اورژانس',
+    playable: true,
+    cover: 'art_empty_bed.svg',
+    endings: [
+      { id: 'narges_kept', name: 'تخت هفت' },
+      { id: 'narges_spent', name: 'تخت خالی' },
+      { id: 'narges_broke', name: 'برگهٔ جور شده' },
+      { id: 'narges_two', name: 'دو تخت' },
+    ],
+  },
+  {
+    id: 'kian',
+    title: 'لیست ۱۸ نفره',
+    role: 'کیان · مربی آکادمی فوتبال',
+    playable: true,
+    cover: 'art_pitch.svg',
+    endings: [
+      { id: 'kian_kept', name: 'آرش' },
+      { id: 'kian_spent', name: 'پارسا' },
+      { id: 'kian_broke', name: 'سینا' },
+      { id: 'kian_nineteen', name: 'نوزدهمی' },
+    ],
+  },
 ];
 
-const TITLES: Record<ScenarioId, string> = Object.fromEntries(
-  CATALOG.map((c) => [c.id, c.title]),
-) as Record<ScenarioId, string>;
+const byId = (id: ScenarioId): CatalogItem => CATALOG.find((c) => c.id === id) as CatalogItem;
 
 // یک بار بالا می‌آید؛ ری‌رندر منو از همین‌جا.
 async function showMenu(): Promise<void> {
@@ -48,7 +101,9 @@ async function showMenu(): Promise<void> {
       title: c.title,
       role: c.role,
       playable: c.playable,
+      cover: c.cover,
       hasSave: Boolean(save),
+      endings: c.endings,
       clearedEndings: meta.cleared[c.id] ?? [],
     });
   }
@@ -72,8 +127,9 @@ async function startScenario(id: ScenarioId, fresh: boolean): Promise<void> {
       story.state.LoadJson(save.inkJsonState);
       art = save.art;
     }
+    const item = byId(id);
     const refs = renderPlay({
-      title: TITLES[id],
+      title: item.title,
       art,
       onExit: () => {
         stopTimer?.();
@@ -108,7 +164,11 @@ async function runFrom(
       const ending = endingOf(story);
       await deleteSave(id);
       if (ending) await markCleared(id, ending);
-      renderEnding(TITLES[id], ending || 'بی‌پایان', () => void showMenu());
+      const item = byId(id);
+      const index = item.endings.findIndex((e) => e.id === ending);
+      const endingName = index >= 0 ? item.endings[index].name : 'بی‌پایان';
+      const position = index >= 0 ? `پایان ${toFa(index + 1)} از ${toFa(item.endings.length)}` : '';
+      renderEnding(item.title, ending || 'بی‌پایان', endingName, position, () => void showMenu());
       return;
     }
 
@@ -131,7 +191,7 @@ async function runFrom(
     stopTimer = null;
 
     const chosen = step.choices.find((c) => c.index === picked);
-    if (chosen) appendBeats(refs, [{ text: `› ${chosen.text}`, speaker: '', art }]);
+    if (chosen) appendBeats(refs, [{ text: `‹ ${chosen.text}`, speaker: '', art }]);
     story.ChooseChoiceIndex(picked);
   }
 }
@@ -140,6 +200,10 @@ async function runFrom(
 function currentKnotName(story: Story): string {
   const p = story.state.currentPathString ?? '';
   return p.split('.')[0] ?? '';
+}
+
+function toFa(n: number): string {
+  return String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
 }
 
 void showMenu();

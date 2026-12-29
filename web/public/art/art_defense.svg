@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="اتاق دفاع پایان‌نامه">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2028"/><stop offset="1" stop-color="#0f141b"/></linearGradient>
+    <radialGradient id="scr" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#ffe1b0" stop-opacity="0.5"/><stop offset="1" stop-color="#8fb4d0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.8"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="120" y="90" width="760" height="470" rx="8" fill="#0b1017" stroke="#39414f" stroke-width="8"/>
+  <rect x="150" y="120" width="700" height="410" fill="#1b2433"/>
+  <circle cx="520" cy="330" r="330" fill="url(#scr)"/>
+  <g fill="#8a8f9c">
+    <rect x="230" y="430" width="44" height="60"/><rect x="298" y="400" width="44" height="90"/><rect x="366" y="418" width="44" height="72"/><rect x="434" y="376" width="44" height="114"/>
+    <rect x="530" y="420" width="44" height="70"/><rect x="598" y="392" width="44" height="98"/><rect x="666" y="410" width="44" height="80"/>
+  </g>
+  <rect x="570" y="440" width="112" height="50" fill="none" stroke="#e07a5f" stroke-width="4" stroke-dasharray="10 6"/>
+  <line x1="200" y1="490" x2="800" y2="490" stroke="#c9ccd4" stroke-width="3"/>
+  <g fill="#c9ccd4" opacity="0.5">
+    <rect x="230" y="160" width="240" height="14"/><rect x="230" y="190" width="170" height="14"/><rect x="230" y="220" width="200" height="14"/>
+  </g>
+  <rect x="1000" y="90" width="480" height="420" fill="#2a3644" stroke="#39414f" stroke-width="10"/>
+  <rect x="1020" y="110" width="440" height="380" fill="#b7c7d6" opacity="0.75"/>
+  <polygon points="1020,110 1220,110 1120,490 920,490" fill="#ffe1b0" opacity="0.2"/>
+  <line x1="1240" y1="110" x2="1240" y2="490" stroke="#39414f" stroke-width="8"/>
+  <line x1="1020" y1="300" x2="1460" y2="300" stroke="#39414f" stroke-width="8"/>
+  <rect x="220" y="650" width="1160" height="40" rx="10" fill="#2a2620"/>
+  <rect x="260" y="690" width="30" height="150" fill="#1a1713"/><rect x="1310" y="690" width="30" height="150" fill="#1a1713"/>
+  <g fill="#c9ccd4" opacity="0.35">
+    <rect x="360" y="630" width="120" height="20"/><rect x="520" y="636" width="90" height="14"/><rect x="1050" y="632" width="130" height="18"/>
+  </g>
+  <g fill="#0c1017">
+    <circle cx="340" cy="570" r="46"/><path d="M230 760 Q 256 610 340 604 Q 424 610 450 760 Z"/>
+    <circle cx="820" cy="578" r="42"/><path d="M726 760 Q 748 616 820 610 Q 892 616 914 760 Z"/>
+    <circle cx="1300" cy="560" r="46"/><path d="M1190 760 Q 1216 600 1300 594 Q 1384 600 1410 760 Z"/>
+    <circle cx="1110" cy="480" r="40"/><path d="M1020 760 Q 1040 520 1110 514 Q 1180 520 1200 760 Z"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#vig)"/>
+</svg>
