@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="خوابگاه، شب">
+  <defs>
+    <radialGradient id="lamp" cx="0.78" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#f3a04a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f3a04a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1118"/>
+      <stop offset="1" stop-color="#1a1f2a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#lamp)"/>
+  <!-- پنجره -->
+  <rect x="980" y="120" width="360" height="300" fill="#0a0d13" stroke="#3a4152" stroke-width="10"/>
+  <rect x="1000" y="140" width="320" height="260" fill="#1f2a3a" opacity="0.7"/>
+  <!-- میز و لپ‌تاپ -->
+  <rect x="180" y="620" width="860" height="26" fill="#2a2620"/>
+  <polygon points="420,600 760,600 800,620 380,620" fill="#c9ccd4"/>
+  <polygon points="430,600 750,600 752,430 432,430" fill="#8a8f9c"/>
+  <rect x="446" y="446" width="290" height="140" fill="#f2a65a" opacity="0.35"/>
+  <!-- سایهٔ تخت -->
+  <rect x="0" y="700" width="1600" height="200" fill="#07090d"/>
+  <text x="800" y="850" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="34" fill="#6b7180">تصویر موقت · خوابگاه، شب</text>
+</svg>

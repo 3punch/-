@@ -1,0 +1,25 @@
+{
+  "name": "chaharrah",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "چهارراه — بازی داستان تعاملی شاخه‌ای (ink + وب RTL)",
+  "scripts": {
+    "compile": "node tools/compile.mjs",
+    "dev": "vite web",
+    "build": "npm run compile && vite build web",
+    "preview": "vite preview web",
+    "coverage": "python3 tools/coverage.py",
+    "lint:fa": "python3 tools/lint_fa.py",
+    "typecheck": "tsc --noEmit -p web"
+  },
+  "dependencies": {
+    "inkjs": "^2.4.1"
+  },
+  "devDependencies": {
+    "inklecate": "^1.8.1",
+    "typescript": "^5.6.3",
+    "vite": "^8.4.6",
+    "@types/node": "^22.0.0"
+  }
+}
