@@ -1,0 +1,161 @@
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --bg: #0d1118;
+  --panel: #161b25;
+  --ink: #e9e6df;
+  --muted: #8a8f9c;
+  --amber: #f2a65a;
+  --line: #2a3140;
+  --danger: #c5695a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Vazirmatn', system-ui, sans-serif;
+  line-height: 1.9;
+  direction: rtl;
+  text-align: right;
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.top { display: flex; align-items: center; justify-content: space-between; }
+.brand { font-size: 1.9rem; margin: 8px 0 0; font-weight: 700; }
+.lede { color: var(--muted); margin: 0; }
+.muted { color: var(--muted); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.card h2 { margin: 0; font-size: 1.25rem; }
+.card-role { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.card-cleared { margin: 0; font-size: 0.9rem; }
+.card-locked { opacity: 0.55; }
+.card-actions { display: flex; flex-direction: column; gap: 8px; margin-top: auto; }
+
+.btn {
+  font: inherit;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.btn.primary { background: var(--amber); color: #15110a; border-color: var(--amber); font-weight: 500; }
+.btn.ghost { color: var(--muted); }
+.btn.small { min-height: 44px; padding: 4px 12px; font-size: 0.9rem; }
+
+/* صفحهٔ بازی */
+.bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  color: var(--muted); font-size: 0.9rem;
+}
+.bar-title { font-weight: 500; color: var(--ink); }
+
+.scene {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #07090d center / cover no-repeat;
+  border: 1px solid var(--line);
+}
+.scene .art { position: absolute; inset: 0; background: inherit; }
+
+.text-wrap {
+  max-height: 34vh;
+  overflow-y: auto;
+  padding: 4px 4px 0;
+}
+.log { display: flex; flex-direction: column; gap: 6px; }
+.line { margin: 0; font-size: 1.05rem; }
+.line.speaker { color: var(--ink); }
+.who {
+  display: inline-block;
+  color: var(--amber);
+  font-size: 0.9rem;
+  margin-inline-end: 8px;
+}
+
+/* انتخاب‌ها پایین، انگشت‌خور */
+.choices {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0 env(safe-area-inset-bottom, 8px);
+  background: linear-gradient(to top, var(--bg) 70%, transparent);
+}
+.choice {
+  font: inherit;
+  min-height: 48px;
+  padding: 10px 16px;
+  text-align: right;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  cursor: pointer;
+}
+.choice:focus-visible, .btn:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+/* کمان تایمر: نازک، بدون عدد */
+.arc { width: 28px; height: 28px; align-self: flex-end; transform: rotate(-90deg); }
+.arc-track, .arc-bar { fill: none; stroke-width: 2; }
+.arc-track { stroke: var(--line); }
+.arc-bar { stroke: var(--amber); stroke-linecap: round; }
+
+.ending { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; }
+.ending h2 { font-size: 2rem; margin: 0; }
+.ending-id { font-size: 0.8rem; direction: ltr; text-align: left; }
+.error { color: var(--danger); padding-top: 24px; display: flex; flex-direction: column; gap: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
